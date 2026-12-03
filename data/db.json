@@ -1,0 +1,71 @@
+{
+  "newstu": [
+    {
+      "id": "1",
+      "sname": "Deepika",
+      "sclass": "10",
+      "regno": "101",
+      "tamil": 85,
+      "eng": 90,
+      "maths": 95,
+      "science": 89,
+      "social": 82
+    },
+    {
+      "id": "2",
+      "sname": "Harini",
+      "sclass": "10",
+      "regno": "102",
+      "tamil": 95,
+      "eng": 92,
+      "maths": 98,
+      "science": 94,
+      "social": 96
+    },
+    {
+      "id": "3",
+      "sname": "Ananya",
+      "sclass": "10",
+      "regno": "103",
+      "tamil": 80,
+      "eng": 85,
+      "maths": 90,
+      "science": 87,
+      "social": 83
+    },
+    {
+      "sname": "Abi Nandhana S",
+      "sclass": "10",
+      "regno": "105",
+      "tamil": 97,
+      "eng": 98,
+      "maths": 93,
+      "science": 100,
+      "social": 90,
+      "id": "IGIcAuF-lFQ"
+    },
+    {
+      "sname": "Dharsha",
+      "sclass": "10",
+      "regno": "106",
+      "tamil": 98,
+      "eng": 99,
+      "maths": 100,
+      "science": 99,
+      "social": 90,
+      "id": "fHwLLNyKcXw"
+    },
+    {
+      "sname": "dgae",
+      "sclass": "10",
+      "regno": "109",
+      "tamil": 89,
+      "eng": 45,
+      "maths": 80,
+      "science": 53,
+      "social": 78,
+      "id": "V00YsTiXD1Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
